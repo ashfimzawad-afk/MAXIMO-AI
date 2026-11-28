@@ -1,0 +1,10 @@
+{
+  "name": "MAXIMO AI",
+  "short_name": "MAXIMO",
+  "description": "One workspace. Multiple intelligent models.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090f",
+  "theme_color": "#09090f",
+  "icons": []
+}
